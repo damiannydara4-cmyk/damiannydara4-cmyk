@@ -14,8 +14,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/FULL--STACK-d81b60?style=for-the-badge" alt="Full-Stack" />
-  <img src="https://img.shields.io/badge/UNIFOR-1f1b22?style=for-the-badge&logo=education&logoColor=white" alt="UNIFOR" />
-  <img src="https://img.shields.io/badge/VISITAS_AO_PERFIL-E91E63?style=for-the-badge" alt="Visitas ao Perfil" />
+  <img src="https://img.shields.io/badge/UNIFOR-1f1b22?style=for-the-badge" alt="UNIFOR" />
+  <img src="https://komarev.com/ghpvc/?username=damiannydara4-cmyk&label=VISITAS%20AO%20PERFIL&color=e91e63&style=for-the-badge" alt="Visitas ao Perfil" />
 </p>
 
 <hr>
@@ -83,12 +83,12 @@
 <h2>📊 <b>estatísticas do github</b></h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=daradamianny&show_icons=true&bg_color=0d1117&title_color=d81b60&icon_color=E91E63&text_color=ffffff&border_color=d81b60" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daradamianny&layout=compact&bg_color=0d1117&title_color=d81b60&text_color=ffffff&border_color=d81b60" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=damiannydara4-cmyk&show_icons=true&bg_color=0d1117&title_color=d81b60&icon_color=E91E63&text_color=ffffff&border_color=d81b60" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=damiannydara4-cmyk&layout=compact&hide_border=false&langs_count=8&bg_color=0d1117&title_color=d81b60&text_color=ffffff&border_color=d81b60" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=daradamianny&background=0d1117&ring=d81b60&fire=E91E63&currStreakLabel=d81b60&border=d81b60" alt="GitHub Streak" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=damiannydara4-cmyk&background=0d1117&ring=d81b60&fire=E91E63&currStreakLabel=d81b60&border=d81b60&stroke=d81b60&sideLabels=ffffff&dates=cccccc&currStreakNum=ffffff&sideNums=ffffff&locale=pt_BR" alt="GitHub Streak" />
 </p>
 
 <hr>
@@ -96,7 +96,7 @@
 <!-- GRÁFICO DE ATIVIDADE (TEMATIZADO EM ROSA/MAGENTA) -->
 <h2>📈 <b>gráfico de atividade</b></h2>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=daradamianny&bg_color=0d1117&color=d81b60&line=E91E63&point=FFFFFF&area=true&hide_border=false" width="100%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=damiannydara4-cmyk&bg_color=0d1117&color=d81b60&line=E91E63&point=FFFFFF&area=true&hide_border=false" width="100%" alt="Activity Graph" />
 </p>
 
 <hr>
@@ -104,7 +104,7 @@
 <!-- CONQUISTAS / TROFÉUS (TEMATIZADO EM ROSA) -->
 <h2>🏆 <b>conquistas</b></h2>
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=daradamianny&theme=flat&column=6&margin-w=10&margin-h=10&bg_color=0d1117&border_color=d81b60&title_color=E91E63" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=damiannydara4-cmyk&theme=radical&column=6&margin-w=10&margin-h=10&no-frame=true" alt="GitHub Trophies" />
 </p>
 
 <hr>
@@ -113,9 +113,9 @@
 <h2>🐍 <b>snake contribution</b></h2>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/daradamianny/daradamianny/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/daradamianny/daradamianny/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/daradamianny/daradamianny/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/damiannydara4-cmyk/damiannydara4-cmyk/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/damiannydara4-cmyk/damiannydara4-cmyk/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/damiannydara4-cmyk/damiannydara4-cmyk/output/github-contribution-grid-snake.svg">
   </picture>
 </p>
 
