@@ -93,18 +93,10 @@
 
 <hr>
 
-<!-- GRÁFICO DE ATIVIDADE (TEMATIZADO EM ROSA/MAGENTA) -->
-<h2>📈 <b>gráfico de atividade</b></h2>
+<!-- GRÁFICO DE CONTRIBUIÇÕES -->
+<h2>📈 <b>gráfico de contribuições</b></h2>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=damiannydara4-cmyk&bg_color=0d1117&color=d81b60&line=E91E63&point=FFFFFF&area=true&hide_border=false" width="100%" alt="Activity Graph" />
-</p>
-
-<hr>
-
-<!-- CONQUISTAS / TROFÉUS (TEMATIZADO EM ROSA) -->
-<h2>🏆 <b>conquistas</b></h2>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=damiannydara4-cmyk&theme=radical&column=6&margin-w=10&margin-h=10&no-frame=true" alt="GitHub Trophies" />
+  <img src="https://ghchart.rshah.org/e91e63/damiannydara4-cmyk" width="100%" alt="Gráfico de contribuições" />
 </p>
 
 <hr>
